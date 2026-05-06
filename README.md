@@ -2,10 +2,10 @@
 
 A conversational CLI agent — built in the spirit of **Cursor** / **Windsurf** / **Claude Code** — that clones any website you point it at. It reasons in a ReAct loop, calls real tools (HTTP fetch, headless Chromium screenshots, vision, file I/O), validates its own output, and remembers what it learns across runs.
 
-Powered by **Gemini 2.5 Pro** (reasoning) and **Gemini 2.5 Flash** (vision + memory summarization).
+Powered by **Gemini 3.1 Pro** (reasoning) and **Gemini 3 Flash** (vision + memory summarization).
 
 ```
-┌─ Site Cloner ────────────────────── gemini-2.5-pro ─┐
+┌─ Site Cloner ────────────────────── gemini-3.1-pro ─┐
 │  ▸ welcome — type a URL to clone.                   │
 │  you  ▸  clone https://scaler.com                   │
 │  ·  Plan: fetch reference, screenshot, see, draft.  │
@@ -357,6 +357,4 @@ For the 2–3 minute video:
 
 ---
 
-## License
 
-MIT.
